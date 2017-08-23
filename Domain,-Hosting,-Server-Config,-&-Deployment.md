@@ -21,3 +21,7 @@ Nginx is configured w/ subdomains on the server in the config files located `/et
 ## Deployment
 
 This repository has a git webhook setup to hit `git.americandevshop.com/git-receive-hook.php` which will handle the "build/deploy" process in the file `/var/git/git-receive-hook.php`. This is triggered on branches `master` & `develop`. 
+
+#### Npm run deploy
+
+The git hook on the server will run `npm run deploy` from the PHP `shell_exec()` command in both `master` and `develop` repo directories. Any pre-processing, compiling, minifying, etc. can be done in that script.
