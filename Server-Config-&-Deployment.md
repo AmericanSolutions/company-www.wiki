@@ -1,0 +1,13 @@
+## Hosting & Server
+
+We're currently running on a digitalocean.com droplet with nginx & php configured.
+
+A record is added in the DO networking config with the needed subdomain names as well.
+
+### Nginx
+
+Nginx is configured w/ subdomains on the server in the config files located `/etc/nginx/sites-enabled/` and serving TLD and sub domains from `/var/www/html` & `/var/[subdomain name]`
+
+## Deployment
+
+This repository has a git webhook setup to hit `git.americandevshop.com/git-receive-hook.php` which will handle the "build/deploy" process in the file `/var/git/git-receive-hook.php`. This is triggered on branches `master` & `develop`.
