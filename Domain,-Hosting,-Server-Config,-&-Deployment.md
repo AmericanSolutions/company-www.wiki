@@ -1,3 +1,11 @@
+## Domain 
+
+Domain purchased through name.com under cory's acct.
+
+## SSL/HTTPS
+
+letsencrypt certbot was used and a cron job is setup to run weekly. https://certbot.eff.org/#ubuntutyakkety-nginx
+
 ## Hosting & Server
 
 We're currently running on a digitalocean.com droplet with nginx & php configured.
