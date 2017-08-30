@@ -2,6 +2,10 @@ http://www.attendly.com/web-design-how-to-get-clients-6-powerful-methods/
 
 http://www.wikihow.com/Advertise-Your-Web-Design-Business
 
+## Local Company Outreach
+Subcontracting from other local web development companies is a great opportunity to pickup odd jobs here and there. Reaching out to them frequently and introducing us as well as services we're more specifically specializing in will make them look better! For example, if we are familiar with custom server scripting like a DB pull and slack message posting, we are more likely to get work advertising that rather "competitive services" to local shops.
+
+
 ---------------------------
 
 
